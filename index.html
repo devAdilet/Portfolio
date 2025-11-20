@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="#home">DevAdilet</a>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#projects" class="nav-link">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <a href="#contact" class="nav-cta">Let’s talk</a>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero" data-section="home">
+        <div class="container hero-grid">
+            <div class="hero-copy">
+                <span class="pill pill-soft">CS student · Open to internships</span>
+                <h1 class="hero-title">Turning coursework into shippable web products.</h1>
+                <p class="hero-description">I'm Adilet, a third-year developer focused on clean, accessible web interfaces. I love taking classroom concepts and rapidly prototyping interactive experiences that feel professional.</p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn-primary">See capstone</a>
+                    <button class="btn-secondary" data-scroll="#about">Quick intro</button>
+                    <a href="resume.pdf" class="btn-ghost" download>Download resume</a>
+                </div>
+                <div class="hero-meta">
+                    <div class="meta-card">
+                        <strong>2nd</strong>
+                        <span>Year CS student</span>
+                    </div>
+                    <div class="meta-card">
+                        <strong>1</strong>
+                        <span>Major project shipped</span>
+                    </div>
+                    <div class="meta-card">
+                        <strong>Frontend / Backend</strong>
+                        <span>Primary focus</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-panel">
+                <div class="glass-card spotlight">
+                    <p class="eyebrow_accent">GEEKS</p>
+                    <h3>UIDON Freelance Project</h3>
+                    <p class="card-text">UIDON is a freelance project that aims to create a platform for users to find and receive offers for their projects.</p>
+                    <div class="tag-list">
+                        <span class="chip">React</span>
+                        <span class="chip">MongoDB</span>
+                        <span class="chip">Tailwind</span>
+                    </div>
+                </div>
+                <div class="glass-card accent">
+                    <h4>Currently learning</h4>
+                    <p class="location">Node.js APIs · animation systems · Java programming</p>
+                    <div class="socials">
+                        <a href="https://github.com/devAdilet" aria-label="GitHub">GitHub</a>
+                        <a href="https://linkedin.com/in/adilet-zhusupov-339715288/" aria-label="LinkedIn">LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="about section" data-section="about">
+        <div class="container section-header">
+            <div>
+                <p class="eyebrow">About</p>
+                <h2>Student developer with practical skills</h2>
+            </div>
+            <p class="muted">I'm currently finishing my first year in computer science and balancing lectures with hands-on builds. Every project is a chance to sharpen fundamentals, learn modern tooling, and collaborate with peers.</p>
+        </div>
+        <div class="container about-grid">
+            <article class="info-card">
+                <h3>Classroom → practical</h3>
+                <p>Getting practical skills from classroom assignments and projects.</p>
+            </article>
+            <article class="info-card">
+                <h3>Currently mastering</h3>
+                <div class="chip-group">
+                    <span class="chip">HTML</span>
+                    <span class="chip">CSS</span>
+                    <span class="chip">JavaScript</span>
+                    <span class="chip">React</span>
+                    <span class="chip">Redux</span>
+                    <span class="chip">Figma</span>
+                    <span class="chip">Git</span>
+                    <span class="chip">Tailwind</span>
+                    <span class="chip">Bootstrap</span>
+                    <span class="chip">Node.js</span>
+                    <span class="chip">Python</span>
+                    <span class="chip">Java</span>
+                </div>
+            </article>
+            <article class="info-card">
+                <h3>Looking for</h3>
+                <ul class="checklist">
+                    <li>Summer internships</li>
+                    <li>Mentored side projects</li>
+                    <li>Freelance landing pages</li>
+                </ul>
+            </article>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects section" data-section="projects">
+        <div class="container section-header">
+            <div>
+                <p class="eyebrow_accent">GEEKS</p>
+                <h2>UIDON Freelance Project</h2>
+            </div>
+            <p class="muted">Best freelance project that I have worked on.</p>
+        </div>
+        <div class="container projects-grid single">
+            <article class="project-card feature">
+                <div class="project-head">
+                    <span class="pill">2023</span>
+                    <div class="tag-list">
+                        <span class="chip">React</span>
+                        <span class="chip">MongoDB</span>
+                        <span class="chip">Tailwind</span>
+                    </div>
+                </div>
+                <h3>UIDON.GEEKS.KG</h3>
+                <p>Developed a platform for new freshman developers to find and receive offers for their projects.</p>
+                <ul class="project-list">
+                    <li>Authentication, role-based dashboards, and Firestore storage.</li>
+                    <li>Database design and implementation.</li>
+                    <li>Working dashboard for users and admins.</li>
+                </ul>
+                <div class="project-footer">
+                    <a href="#" class="text-link">Updated version coming soon</a>
+                    <span class="duration">Team build</span>
+                </div>
+            </article>
+            <article class="project-card subtle">
+                <div class="project-head">
+                    <span class="pill">Practical work</span>
+                </div>
+                <h3>Solving problems</h3>
+                <p>leetcode problems and other coding problems to improve my skills.</p>
+                <div class="tag-list">
+                    <span class="chip">Java</span>
+                    <span class="chip">JavaScript</span>
+                    <span class="chip">Python</span>
+                </div>
+                
+                <div class="project-footer">
+                    <a href="https://github.com/devAdilet/" class="text-link">View GitHub</a>
+                    <span class="duration">Ongoing</span>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section" data-section="contact">
+        <div class="container contact-grid">
+            <div class="contact-card">
+                <p class="eyebrow">Let’s collaborate</p>
+                <h2>Have an internship or side project?</h2>
+                <p class="muted">I'm quick to iterate, communicative, and eager to learn from real-world teams. Send any context you have and I'll reply within a day.</p>
+                <div class="contact-meta">
+                    <div>
+                        <span class="label">Email</span>
+                        <a href="mailto:devzhusupov@gmail.com">devzhusupov@gmail.com</a>
+                    </div>
+                    <div>
+                        <span class="label">Social</span>
+                        <a href="https://linkedin.com/in/adilet-zhusupov-339715288/">LinkedIn</a> · <a href="https://github.com/devAdilet">GitHub</a>
+                    </div>
+                </div>
+            </div>
+            <form id="contactForm" class="contact-form" action="https://formspree.io/f/mvglwlvy"
+            method="POST">
+                <!-- Replace the action URL with your Formspree form ID to start receiving emails -->
+                <label>
+                    <span>Name</span>
+                    <input type="text" name="name" placeholder="Walter White" required>
+                </label>
+                <label>
+                    <span>Email</span>
+                    <input type="email" name="_replyto" placeholder="you@email.com" required>
+                </label>
+                <label>
+                    <span>Project vision</span>
+                    <textarea rows="4" name="message" placeholder="Tell me about goals, timeline, budget..." required></textarea>
+                </label>
+                <input type="hidden" name="_subject" value="New message from DevAdilet portfolio">
+                <div class="form-status" data-status aria-live="polite"></div>
+                <button type="submit" class="btn-primary full">Send message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <p>&copy; 2025 DevAdilet. Built with care.</p>
+            <div class="footer-links">
+                <a href="#">Privacy</a>
+                <a href="#">Dribbble</a>
+                <a href="#">Behance</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
